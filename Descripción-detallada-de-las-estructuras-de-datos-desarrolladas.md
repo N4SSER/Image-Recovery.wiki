@@ -1,6 +1,6 @@
 # Descripción detallada de las estructuras de datos desarrolladas
 
-En el proyecto se usó esta estructura de datos:
+En el proyecto se usaron estas estructuras de datos:
 
 - Vec3b
 
@@ -16,3 +16,11 @@ Scrrenshot 1 | Scrrenshot 2
 ![](https://github.com/PabloRamosM/PagesTareaCorta/blob/main/1.png) | ![](https://github.com/PabloRamosM/PagesTareaCorta/blob/main/3.png)
 
 Vemos como en el método de fitness podemos modificar de manera sencilla la tripleta de Vec3b de los genes.
+
+- Punteros
+
+El puntero target: Es un puntero que alberga como una matriz la información,del objetivo para el fitness. Luego está el puntero llamado genes el cual es es un puntero que almacena cada matriz de datos de los individuos.  Luego está el puntero llamado n_genes el cual almacena la información de la nueva generación. Por último está el puntero llamado population el cual almacena cada individuo de una población.
+
+Scrrenshot 1 | Scrrenshot 2
+:----------: | :--------:
+![](https://github.com/PabloRamosM/PagesTareaCorta/blob/main/12.jpeg) | ![](https://github.com/PabloRamosM/PagesTareaCorta/blob/main/13.jpeg)
