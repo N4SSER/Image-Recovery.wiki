@@ -1,6 +1,5 @@
 # Descripción detallada de las estructuras de datos desarrolladas
 
-# Descripción detallada de los algoritmos desarrollados
 En el proyecto se usó esta estructura de datos:
 
 - Vec3b
